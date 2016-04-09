@@ -5,7 +5,7 @@
 3. Write an fsm.yaml file for your desired machine. See YamlDescription for details.
 4. Write event handlers for the states. See FsmActions for details.
 5. Add the Fantasm mount point to your app.yaml file. See AppYaml for details.
-6. Hit the machine-specific url for your machine. The FSM will begin to execute, queuing tasks and executing your 7. event handlers. See MachineEntryPoints for details.
+6. Hit the machine-specific url for your machine. The FSM will begin to execute, queuing tasks and executing your event handlers. See MachineEntryPoints for details.
 
 ### Sample Machines
 
